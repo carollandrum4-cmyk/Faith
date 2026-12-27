@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#17152a">
+    <title>Faith AI — Learn out loud</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#home" aria-label="Faith AI home">
+          <span class="brand-mark" aria-hidden="true">F</span>
+          <span>faith<span class="brand-accent">.ai</span></span>
+        </a>
+        <span class="demo-label"><span class="status-dot" aria-hidden="true"></span> Interactive demo</span>
+      </header>
+
+      <section class="hero" id="home" aria-labelledby="page-title">
+        <p class="eyebrow">Your learning companion</p>
+        <h1 id="page-title">Meet Faith.<br><span>Learning, out loud.</span></h1>
+        <p class="intro">Pick a moment below. Faith will show a sample reply and speak it in a voice available on your device.</p>
+      </section>
+
+      <section class="voice-panel" aria-labelledby="voice-title">
+        <div class="voice-copy">
+          <span class="voice-icon" aria-hidden="true">♫</span>
+          <div>
+            <h2 id="voice-title">Faith's voice</h2>
+            <p id="voice-status" role="status" aria-live="polite">Checking browser voice support…</p>
+          </div>
+        </div>
+        <div class="voice-controls">
+          <label class="sr-only" for="voice-select">Choose a voice</label>
+          <select id="voice-select" aria-label="Choose a voice">
+            <option value="">System default voice</option>
+          </select>
+          <button class="button button-quiet" id="voice-toggle" type="button" aria-pressed="true">Voice on</button>
+          <button class="button button-quiet" id="stop-button" type="button">Stop</button>
+        </div>
+      </section>
+
+      <section class="demo-section" aria-labelledby="demo-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Try a sample</p>
+            <h2 id="demo-title">What should Faith do?</h2>
+          </div>
+          <span class="scripted-note">Scripted demo replies</span>
+        </div>
+
+        <div class="demo-grid">
+          <button class="demo-card" type="button" data-demo="tutor">
+            <span class="card-icon icon-lavender" aria-hidden="true">01</span>
+            <span class="card-title">Be my tutor</span>
+            <span class="card-description">A quick multiplication trick</span>
+            <span class="card-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button class="demo-card" type="button" data-demo="teach">
+            <span class="card-icon icon-peach" aria-hidden="true">02</span>
+            <span class="card-title">Teach me something</span>
+            <span class="card-description">Practice three Spanish greetings</span>
+            <span class="card-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button class="demo-card" type="button" data-demo="rhyme">
+            <span class="card-icon icon-mint" aria-hidden="true">03</span>
+            <span class="card-title">Make it memorable</span>
+            <span class="card-description">A little learning rhyme</span>
+            <span class="card-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button class="demo-card" type="button" data-demo="dance">
+            <span class="card-icon icon-yellow" aria-hidden="true">04</span>
+            <span class="card-title">Get moving</span>
+            <span class="card-description">Follow Faith's dance directions</span>
+            <span class="card-arrow" aria-hidden="true">↗</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="reply-panel" id="reply-panel" aria-labelledby="reply-title" hidden>
+        <div class="reply-heading">
+          <div>
+            <p class="eyebrow">Faith says</p>
+            <h2 id="reply-title">Sample reply</h2>
+          </div>
+          <button class="button button-play" id="speak-button" type="button" aria-label="Speak this reply again">▶ <span>Play again</span></button>
+        </div>
+        <p class="reply-text" id="reply-text"></p>
+      </section>
+
+      <footer class="footer">
+        <span>Voice powered by your browser</span>
+        <span>No microphone or account needed</span>
+      </footer>
+    </main>
+  </body>
+</html>
